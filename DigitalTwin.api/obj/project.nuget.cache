@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "1szhkxVXjsk=",
+  "success": true,
+  "projectFilePath": "F:\\projects\\Digital Twin\\DigitalTwin.api\\DigitalTwin.api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lyr1csan\\.nuget\\packages\\fastendpoints\\7.1.1\\fastendpoints.7.1.1.nupkg.sha512",
+    "C:\\Users\\lyr1csan\\.nuget\\packages\\fastendpoints.attributes\\7.1.1\\fastendpoints.attributes.7.1.1.nupkg.sha512",
+    "C:\\Users\\lyr1csan\\.nuget\\packages\\fastendpoints.messaging.core\\7.1.1\\fastendpoints.messaging.core.7.1.1.nupkg.sha512",
+    "C:\\Users\\lyr1csan\\.nuget\\packages\\fluentvalidation\\12.1.0\\fluentvalidation.12.1.0.nupkg.sha512",
+    "C:\\Users\\lyr1csan\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "C:\\Users\\lyr1csan\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

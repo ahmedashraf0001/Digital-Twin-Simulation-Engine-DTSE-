@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="Digital Twin/Digital Twin.csproj" />
+  <Project Path="DigitalTwin.api/DigitalTwin.api.csproj" Id="309158f9-1fd7-4522-8c91-52ed2be516f0" />
+  <Project Path="DigitalTwin.app/DigitalTwin.app.csproj" Id="2a29ea71-da08-477c-9e14-d062a073ccb1" />
 </Solution>

@@ -1,0 +1,12 @@
+F:\projects\Digital Twin\DigitalTwin.app\bin\Debug\net10.0\DigitalTwin.app.deps.json
+F:\projects\Digital Twin\DigitalTwin.app\bin\Debug\net10.0\DigitalTwin.app.dll
+F:\projects\Digital Twin\DigitalTwin.app\bin\Debug\net10.0\DigitalTwin.app.pdb
+F:\projects\Digital Twin\DigitalTwin.app\obj\Debug\net10.0\DigitalTwin.app.GeneratedMSBuildEditorConfig.editorconfig
+F:\projects\Digital Twin\DigitalTwin.app\obj\Debug\net10.0\DigitalTwin.app.AssemblyInfoInputs.cache
+F:\projects\Digital Twin\DigitalTwin.app\obj\Debug\net10.0\DigitalTwin.app.AssemblyInfo.cs
+F:\projects\Digital Twin\DigitalTwin.app\obj\Debug\net10.0\DigitalTwin.app.csproj.CoreCompileInputs.cache
+F:\projects\Digital Twin\DigitalTwin.app\obj\Debug\net10.0\DigitalTwin.app.sourcelink.json
+F:\projects\Digital Twin\DigitalTwin.app\obj\Debug\net10.0\DigitalTwin.app.dll
+F:\projects\Digital Twin\DigitalTwin.app\obj\Debug\net10.0\refint\DigitalTwin.app.dll
+F:\projects\Digital Twin\DigitalTwin.app\obj\Debug\net10.0\DigitalTwin.app.pdb
+F:\projects\Digital Twin\DigitalTwin.app\obj\Debug\net10.0\ref\DigitalTwin.app.dll
