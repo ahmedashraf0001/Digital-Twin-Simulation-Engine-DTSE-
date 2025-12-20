@@ -1,11 +1,7 @@
-﻿using Digital_Twin.Interfaces;
-using System;
-using System.Collections.Generic;
-using System.Text;
+﻿
 using System.Text.Json.Serialization;
-using System.Threading.Tasks.Sources;
 
-namespace Digital_Twin.Metadata
+namespace DigitalTwin.Core.Metadata
 {
     public enum TaskStatus
     {

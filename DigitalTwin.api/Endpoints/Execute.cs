@@ -1,15 +1,15 @@
-﻿using Digital_Twin.Interfaces;
-using Digital_Twin.Metadata;
+﻿using DigitalTwin.Core.Interfaces;
+using DigitalTwin.Core.Metadata;
 using FastEndpoints;
 
 namespace DigitalTwin.api.Endpoints
 {
-    public class Execute : Endpoint<SimulationParameters, SimulationResult>
+    public class Execute : Endpoint<SimulationParameters, SimulationRun>
     {
-        ISimulationEngine _engine;
-        public Execute(ISimulationEngine engine)
+        ISimulationController Controller;
+        public Execute(ISimulationController Controller)
         {
-            _engine = engine;
+            this.Controller = Controller;
         }
         public override void Configure()
         {
@@ -18,9 +18,8 @@ namespace DigitalTwin.api.Endpoints
         }
         public override async System.Threading.Tasks.Task HandleAsync(SimulationParameters req, CancellationToken ct)
         {
-            _engine.Initialize(req);
-            var result = await _engine.Run();
-            await Send.OkAsync(result, cancellation: ct);
+            var result = await Controller.RunSimulationAsync(req);
+            await Send.OkAsync(result, ct);
         }
     }
 }

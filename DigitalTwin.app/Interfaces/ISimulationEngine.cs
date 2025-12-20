@@ -1,15 +1,16 @@
-﻿using Digital_Twin.Metadata;
+﻿using DigitalTwin.Core.Metadata;
 using System;
 using System.Collections.Generic;
 using System.Text;
-using Task = Digital_Twin.Metadata.Task;
+using Task = DigitalTwin.Core.Metadata.Task;
 
-namespace Digital_Twin.Interfaces
+namespace DigitalTwin.Core.Interfaces
 {
     public interface ISimulationEngine
     {
-        Task<SimulationResult> Run();
+        Task<SimulationRun> Run();
         void Initialize(SimulationParameters Parameters);
         bool IsInitialized();
+        SimulationParameters GetEngineParameters();
     }
 }

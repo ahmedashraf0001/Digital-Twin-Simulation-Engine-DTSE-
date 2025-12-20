@@ -1,5 +1,5 @@
 ﻿
-namespace Digital_Twin.Interfaces
+namespace DigitalTwin.Core.Interfaces
 {
     public interface IDependancyManager
     {

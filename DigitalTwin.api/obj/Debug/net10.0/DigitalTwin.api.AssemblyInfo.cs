@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DigitalTwin.api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+04b63eff0e83ec1ec8b47b508012e01006f88413")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5f3e69ca600de41fdd724a7693ba379e062d9a2c")]
 [assembly: System.Reflection.AssemblyProductAttribute("DigitalTwin.api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DigitalTwin.api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

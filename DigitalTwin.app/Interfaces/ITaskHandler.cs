@@ -1,7 +1,7 @@
-﻿using Digital_Twin.Metadata;
-using Task = Digital_Twin.Metadata.Task;
+﻿using DigitalTwin.Core.Metadata;
+using Task = DigitalTwin.Core.Metadata.Task;
 
-namespace Digital_Twin.Interfaces
+namespace DigitalTwin.Core.Interfaces
 {
     public interface ITaskHandler
     {

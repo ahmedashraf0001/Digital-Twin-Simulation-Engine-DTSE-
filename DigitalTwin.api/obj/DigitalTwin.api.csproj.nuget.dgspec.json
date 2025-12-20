@@ -32,8 +32,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "F:\\projects\\Digital Twin\\DigitalTwin.app\\DigitalTwin.app.csproj": {
-                "projectPath": "F:\\projects\\Digital Twin\\DigitalTwin.app\\DigitalTwin.app.csproj"
+              "F:\\projects\\Digital Twin\\DigitalTwin.app\\DigitalTwin.Core.csproj": {
+                "projectPath": "F:\\projects\\Digital Twin\\DigitalTwin.app\\DigitalTwin.Core.csproj"
               }
             }
           }
@@ -500,12 +500,12 @@
         }
       }
     },
-    "F:\\projects\\Digital Twin\\DigitalTwin.app\\DigitalTwin.app.csproj": {
+    "F:\\projects\\Digital Twin\\DigitalTwin.app\\DigitalTwin.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\projects\\Digital Twin\\DigitalTwin.app\\DigitalTwin.app.csproj",
-        "projectName": "DigitalTwin.app",
-        "projectPath": "F:\\projects\\Digital Twin\\DigitalTwin.app\\DigitalTwin.app.csproj",
+        "projectUniqueName": "F:\\projects\\Digital Twin\\DigitalTwin.app\\DigitalTwin.Core.csproj",
+        "projectName": "DigitalTwin.Core",
+        "projectPath": "F:\\projects\\Digital Twin\\DigitalTwin.app\\DigitalTwin.Core.csproj",
         "packagesPath": "C:\\Users\\lyr1csan\\.nuget\\packages\\",
         "outputPath": "F:\\projects\\Digital Twin\\DigitalTwin.app\\obj\\",
         "projectStyle": "PackageReference",

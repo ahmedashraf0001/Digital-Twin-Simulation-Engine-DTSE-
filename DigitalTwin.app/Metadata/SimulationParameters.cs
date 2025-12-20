@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Digital_Twin.Metadata
+namespace DigitalTwin.Core.Metadata
 {
     public class SimulationParameters
     {

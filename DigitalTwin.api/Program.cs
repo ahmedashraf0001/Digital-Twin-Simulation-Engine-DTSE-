@@ -15,7 +15,7 @@ namespace DigitalTwin.api
 
             builder.Services.AddControllers();
             builder.Services.AddOpenApi();
-            builder.Services.InjectDependancies();
+            builder.Services.InjectDependencies();
             builder.Services.InjectUpTime();
             builder.Services.ConfigureCors();
             builder.Services.AddEndpointsApiExplorer();
@@ -35,6 +35,8 @@ namespace DigitalTwin.api
             app.ConfigureExceptionHandler();
 
             app.UseAuthorization();
+
+            app.UseConfiguredInfrastructure();
 
             app.UseFastEndpoints();
 

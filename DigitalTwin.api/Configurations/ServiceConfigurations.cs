@@ -1,15 +1,37 @@
-﻿using System.Net.NetworkInformation;
-
+﻿using DigitalTwin.Core.Database;
+using DigitalTwin.Core.Helpers;
+using DigitalTwin.Core.Infrastructure;
+using DigitalTwin.Core.Interfaces;
+using Microsoft.EntityFrameworkCore;
+using System.Net.NetworkInformation;
 namespace DigitalTwin.api.Configurations
 {
     public static partial class ServiceConfigurations
     {
-        public static void InjectDependancies(this IServiceCollection Services)
+        public static void InjectDependencies(this IServiceCollection services) 
         {
-            Services.AddSingleton<Digital_Twin.Interfaces.ISimulationEngine, Digital_Twin.Core.SimulationEngine>();
-            Services.AddSingleton<Digital_Twin.Interfaces.ITaskHandler, Digital_Twin.Core.TaskHandler>();
-            Services.AddSingleton<Digital_Twin.Interfaces.IDependancyManager, Digital_Twin.Core.DependancyManager>();
-            Services.AddSingleton<Digital_Twin.Interfaces.ISimulationClock, Digital_Twin.Core.SimulationClock>();
+            services.AddSingleton<ISimulationEngine, SimulationEngine>();
+            services.AddSingleton<ITaskHandler, TaskHandler>();
+            services.AddSingleton<IDependancyManager, DependancyManager>();
+            services.AddSingleton<ISimulationClock, SimulationClock>();
+            services.AddSingleton<IResourceManager, ResourceManager>();
+            services.AddSingleton<IExportService, ExportService>();
+
+            services.AddScoped<ISimulationController, SimulationController>();
+            services.AddScoped(typeof(IDatabaseRepository<>), typeof(DatabaseRepository<>));
+
+            services.AddDbContext<ContextDB>(options =>
+            {
+                options.UseSqlite("Data Source=runs.db");
+            });
+        }
+        public static void UseConfiguredInfrastructure(this WebApplication app)
+        {
+            using (var scope = app.Services.CreateScope())
+            {
+                var db = scope.ServiceProvider.GetRequiredService<ContextDB>();
+                db.Database.Migrate();
+            }
         }
         public static void InjectUpTime(this IServiceCollection services)
         {

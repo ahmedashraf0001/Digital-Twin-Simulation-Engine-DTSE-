@@ -1,13 +1,15 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
 using System.Text;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
-namespace Digital_Twin.Metadata
+namespace DigitalTwin.Core.Metadata
 {
     public class TaskExecution
     {
+        [Key]
         public Guid TaskId { get; set; }
         public string Name { get; set; } = string.Empty;
         public TimeSpan StartTime { get; set; }

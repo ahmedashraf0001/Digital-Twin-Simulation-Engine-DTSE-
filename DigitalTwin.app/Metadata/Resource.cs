@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Text;
 using System.Text.Json.Serialization;
 
-namespace Digital_Twin.Metadata
+namespace DigitalTwin.Core.Metadata
 {
     public enum ResourceType
     {
