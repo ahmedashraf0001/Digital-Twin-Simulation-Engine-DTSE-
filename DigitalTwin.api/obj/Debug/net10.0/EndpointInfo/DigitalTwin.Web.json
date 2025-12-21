@@ -13,6 +13,150 @@
     }
   ],
   "paths": {
+    "/process/compare": {
+      "post": {
+        "tags": [
+          "DigitalTwin.Web"
+        ],
+        "operationId": "DigitalTwinWebEndpointsCompare",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CompareRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComparisonResult"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/process/runs/{RunId}/export": {
+      "get": {
+        "tags": [
+          "DigitalTwin.Web"
+        ],
+        "operationId": "DigitalTwinWebEndpointsExportToExcel",
+        "requestBody": {
+          "content": {
+            "*/*": {
+              "schema": {
+                "$ref": "#/components/schemas/Request"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Request"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string",
+                  "format": "byte"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/process/analytics": {
+      "get": {
+        "tags": [
+          "DigitalTwin.Web"
+        ],
+        "operationId": "DigitalTwinWebEndpointsGetAnalytics",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GlobalAnalytics"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/process/runs/{RunId}": {
+      "get": {
+        "tags": [
+          "DigitalTwin.Web"
+        ],
+        "operationId": "DigitalTwinWebEndpointsGetRunById",
+        "requestBody": {
+          "content": {
+            "*/*": {
+              "schema": {
+                "$ref": "#/components/schemas/Request"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Request"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SimulationRun"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/process/runs": {
+      "get": {
+        "tags": [
+          "DigitalTwin.Web"
+        ],
+        "operationId": "DigitalTwinWebEndpointsGetRuns",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SimulationRun"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/process/execute": {
       "post": {
         "tags": [
@@ -66,6 +210,122 @@
   },
   "components": {
     "schemas": {
+      "CompareRequest": {
+        "type": "object",
+        "properties": {
+          "firstRunId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "secondRunId": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "ComparisonResult": {
+        "type": "object",
+        "properties": {
+          "baseRunId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "comparedRunId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "costDifference": {
+            "pattern": "^-?(?:0|[1-9]\\d*)(?:\\.\\d+)?$",
+            "type": [
+              "number",
+              "string"
+            ],
+            "format": "double"
+          },
+          "durationDifference": {
+            "pattern": "^-?(?:0|[1-9]\\d*)(?:\\.\\d+)?(?:[eE][+-]?\\d+)?$",
+            "type": [
+              "number",
+              "string"
+            ],
+            "format": "double"
+          },
+          "oldBottleneckResourceId": {
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "uuid"
+          },
+          "newBottleneckResourceId": {
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "uuid"
+          },
+          "recommendation": {
+            "type": "string"
+          }
+        }
+      },
+      "GlobalAnalytics": {
+        "type": "object",
+        "properties": {
+          "totalSimulationsCount": {
+            "pattern": "^-?(?:0|[1-9]\\d*)$",
+            "type": [
+              "integer",
+              "string"
+            ],
+            "format": "int32"
+          },
+          "bottleneckHotspots": {
+            "type": "object",
+            "additionalProperties": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32"
+            }
+          },
+          "resourceUtilizationBenchmarks": {
+            "type": "object",
+            "additionalProperties": {
+              "pattern": "^-?(?:0|[1-9]\\d*)(?:\\.\\d+)?(?:[eE][+-]?\\d+)?$",
+              "type": [
+                "number",
+                "string"
+              ],
+              "format": "double"
+            }
+          },
+          "averageTotalCost": {
+            "pattern": "^-?(?:0|[1-9]\\d*)(?:\\.\\d+)?$",
+            "type": [
+              "number",
+              "string"
+            ],
+            "format": "double"
+          },
+          "totalIdleCostSpent": {
+            "pattern": "^-?(?:0|[1-9]\\d*)(?:\\.\\d+)?$",
+            "type": [
+              "number",
+              "string"
+            ],
+            "format": "double"
+          },
+          "bestPerformingDuration": {
+            "$ref": "#/components/schemas/PerformanceMilestone"
+          },
+          "mostCostEffectiveRun": {
+            "$ref": "#/components/schemas/PerformanceMilestone"
+          }
+        }
+      },
       "HealthCheckResponse": {
         "type": "object",
         "properties": {
@@ -105,6 +365,38 @@
               "string"
             ],
             "format": "double"
+          }
+        }
+      },
+      "PerformanceMilestone": {
+        "type": "object",
+        "properties": {
+          "simulationId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "simulationName": {
+            "type": "string"
+          },
+          "value": {
+            "pattern": "^-?(?:0|[1-9]\\d*)(?:\\.\\d+)?(?:[eE][+-]?\\d+)?$",
+            "type": [
+              "number",
+              "string"
+            ],
+            "format": "double"
+          },
+          "formattedValue": {
+            "type": "string"
+          }
+        }
+      },
+      "Request": {
+        "type": "object",
+        "properties": {
+          "runId": {
+            "type": "string",
+            "format": "uuid"
           }
         }
       },
@@ -185,12 +477,8 @@
         "type": "object",
         "properties": {
           "id": {
-            "pattern": "^-?(?:0|[1-9]\\d*)$",
-            "type": [
-              "integer",
-              "string"
-            ],
-            "format": "int32"
+            "type": "string",
+            "format": "uuid"
           },
           "resourceId": {
             "type": "string",
@@ -215,12 +503,8 @@
         "type": "object",
         "properties": {
           "id": {
-            "pattern": "^-?(?:0|[1-9]\\d*)$",
-            "type": [
-              "integer",
-              "string"
-            ],
-            "format": "int32"
+            "type": "string",
+            "format": "uuid"
           },
           "idleTime": {
             "pattern": "^-?(?:0|[1-9]\\d*)(?:\\.\\d+)?(?:[eE][+-]?\\d+)?$",
@@ -275,6 +559,9 @@
       "SimulationParameters": {
         "type": "object",
         "properties": {
+          "simulationName": {
+            "type": "string"
+          },
           "tasks": {
             "type": "array",
             "items": {
@@ -295,6 +582,9 @@
           "simulationId": {
             "type": "string",
             "format": "uuid"
+          },
+          "simulationName": {
+            "type": "string"
           },
           "status": {
             "$ref": "#/components/schemas/SimulationStatus"

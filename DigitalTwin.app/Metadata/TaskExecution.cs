@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel.DataAnnotations;
-using System.Text;
-using System.Text.Json;
+﻿using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
 
 namespace DigitalTwin.Core.Metadata
@@ -18,7 +14,7 @@ namespace DigitalTwin.Core.Metadata
         public double ReadyAt { get; set; }
         public TaskStatus Status { get; set; }
         [JsonIgnore]
-        public List<ResourceRequirement> AssignedResources { get; set; }
+        public List<ResourceRequirement>? AssignedResources { get; set; }
         public int Duration
         {
             get
@@ -27,7 +23,4 @@ namespace DigitalTwin.Core.Metadata
             }
         }
     }
-
-
-
 }

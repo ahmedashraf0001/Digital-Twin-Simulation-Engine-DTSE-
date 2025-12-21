@@ -3,44 +3,32 @@
   "WorkspaceRootPath": "F:\\projects\\Digital Twin\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|f:\\projects\\digital twin\\digitaltwin.app\\persistence\\contextdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|solutionrelative:digitaltwin.app\\persistence\\contextdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|f:\\projects\\digital twin\\digitaltwin.app\\persistence\\databaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|solutionrelative:digitaltwin.app\\persistence\\databaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{309158F9-1FD7-4522-8C91-52ED2BE516F0}|DigitalTwin.api\\DigitalTwin.Web.csproj|f:\\projects\\digital twin\\digitaltwin.api\\configurations\\serviceconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{309158F9-1FD7-4522-8C91-52ED2BE516F0}|DigitalTwin.api\\DigitalTwin.Web.csproj|solutionrelative:digitaltwin.api\\configurations\\serviceconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|f:\\projects\\digital twin\\digitaltwin.app\\helpers\\exportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|solutionrelative:digitaltwin.app\\helpers\\exportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|f:\\projects\\digital twin\\digitaltwin.app\\infrastructure\\simulationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|solutionrelative:digitaltwin.app\\infrastructure\\simulationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|f:\\projects\\digital twin\\digitaltwin.app\\interfaces\\isimulationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|solutionrelative:digitaltwin.app\\interfaces\\isimulationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|f:\\projects\\digital twin\\digitaltwin.app\\infrastructure\\simulationengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|solutionrelative:digitaltwin.app\\infrastructure\\simulationengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|f:\\projects\\digital twin\\digitaltwin.app\\infrastructure\\resourcemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|solutionrelative:digitaltwin.app\\infrastructure\\resourcemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{309158F9-1FD7-4522-8C91-52ED2BE516F0}|DigitalTwin.api\\DigitalTwin.Web.csproj|f:\\projects\\digital twin\\digitaltwin.api\\endpoints\\exporttoexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309158F9-1FD7-4522-8C91-52ED2BE516F0}|DigitalTwin.api\\DigitalTwin.Web.csproj|solutionrelative:digitaltwin.api\\endpoints\\exporttoexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|f:\\projects\\digital twin\\digitaltwin.app\\infrastructure\\taskhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|solutionrelative:digitaltwin.app\\infrastructure\\taskhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{309158F9-1FD7-4522-8C91-52ED2BE516F0}|DigitalTwin.api\\DigitalTwin.Web.csproj|f:\\projects\\digital twin\\digitaltwin.api\\endpoints\\getanalytics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309158F9-1FD7-4522-8C91-52ED2BE516F0}|DigitalTwin.api\\DigitalTwin.Web.csproj|solutionrelative:digitaltwin.api\\endpoints\\getanalytics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{309158F9-1FD7-4522-8C91-52ED2BE516F0}|DigitalTwin.api\\DigitalTwin.Web.csproj|f:\\projects\\digital twin\\digitaltwin.api\\endpoints\\execute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{309158F9-1FD7-4522-8C91-52ED2BE516F0}|DigitalTwin.api\\DigitalTwin.Web.csproj|solutionrelative:digitaltwin.api\\endpoints\\execute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{309158F9-1FD7-4522-8C91-52ED2BE516F0}|DigitalTwin.api\\DigitalTwin.Web.csproj|f:\\projects\\digital twin\\digitaltwin.api\\endpoints\\health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{309158F9-1FD7-4522-8C91-52ED2BE516F0}|DigitalTwin.api\\DigitalTwin.Web.csproj|solutionrelative:digitaltwin.api\\endpoints\\health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|f:\\projects\\digital twin\\digitaltwin.app\\metadata\\globalanalytics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2A29EA71-DA08-477C-9E14-D062A073CCB1}|DigitalTwin.app\\DigitalTwin.Core.csproj|solutionrelative:digitaltwin.app\\metadata\\globalanalytics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -49,143 +37,97 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 2622,
-          "SelectedChildIndex": 1,
+          "DockedWidth": 68,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DatabaseRepository.cs",
-              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Persistence\\DatabaseRepository.cs",
-              "RelativeDocumentMoniker": "DigitalTwin.app\\Persistence\\DatabaseRepository.cs",
-              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Persistence\\DatabaseRepository.cs",
-              "RelativeToolTip": "DigitalTwin.app\\Persistence\\DatabaseRepository.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAArwDcAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-20T22:37:09.792Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ContextDB.cs",
-              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Persistence\\ContextDB.cs",
-              "RelativeDocumentMoniker": "DigitalTwin.app\\Persistence\\ContextDB.cs",
-              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Persistence\\ContextDB.cs*",
-              "RelativeToolTip": "DigitalTwin.app\\Persistence\\ContextDB.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Title": "ExportService.cs",
+              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Helpers\\ExportService.cs",
+              "RelativeDocumentMoniker": "DigitalTwin.app\\Helpers\\ExportService.cs",
+              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Helpers\\ExportService.cs*",
+              "RelativeToolTip": "DigitalTwin.app\\Helpers\\ExportService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-20T22:35:00.915Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ResourceManager.cs",
-              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Infrastructure\\ResourceManager.cs",
-              "RelativeDocumentMoniker": "DigitalTwin.app\\Infrastructure\\ResourceManager.cs",
-              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Infrastructure\\ResourceManager.cs",
-              "RelativeToolTip": "DigitalTwin.app\\Infrastructure\\ResourceManager.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAhwA0AAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-20T22:29:39.007Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "TaskHandler.cs",
-              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Infrastructure\\TaskHandler.cs",
-              "RelativeDocumentMoniker": "DigitalTwin.app\\Infrastructure\\TaskHandler.cs",
-              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Infrastructure\\TaskHandler.cs",
-              "RelativeToolTip": "DigitalTwin.app\\Infrastructure\\TaskHandler.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAhwBwAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-20T22:27:46.161Z",
+              "WhenOpened": "2025-12-21T23:57:33.539Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ServiceConfigurations.cs",
-              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.api\\Configurations\\ServiceConfigurations.cs",
-              "RelativeDocumentMoniker": "DigitalTwin.api\\Configurations\\ServiceConfigurations.cs",
-              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.api\\Configurations\\ServiceConfigurations.cs",
-              "RelativeToolTip": "DigitalTwin.api\\Configurations\\ServiceConfigurations.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Title": "ISimulationController.cs",
+              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Interfaces\\ISimulationController.cs",
+              "RelativeDocumentMoniker": "DigitalTwin.app\\Interfaces\\ISimulationController.cs",
+              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Interfaces\\ISimulationController.cs",
+              "RelativeToolTip": "DigitalTwin.app\\Interfaces\\ISimulationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-20T22:25:33.227Z",
+              "WhenOpened": "2025-12-21T23:56:42.325Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "SimulationEngine.cs",
-              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Infrastructure\\SimulationEngine.cs",
-              "RelativeDocumentMoniker": "DigitalTwin.app\\Infrastructure\\SimulationEngine.cs",
-              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Infrastructure\\SimulationEngine.cs",
-              "RelativeToolTip": "DigitalTwin.app\\Infrastructure\\SimulationEngine.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAQwB4AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-20T22:25:16.577Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Health.cs",
-              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.api\\Endpoints\\Health.cs",
-              "RelativeDocumentMoniker": "DigitalTwin.api\\Endpoints\\Health.cs",
-              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.api\\Endpoints\\Health.cs",
-              "RelativeToolTip": "DigitalTwin.api\\Endpoints\\Health.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-20T22:21:21.005Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Execute.cs",
-              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.api\\Endpoints\\Execute.cs",
-              "RelativeDocumentMoniker": "DigitalTwin.api\\Endpoints\\Execute.cs",
-              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.api\\Endpoints\\Execute.cs",
-              "RelativeToolTip": "DigitalTwin.api\\Endpoints\\Execute.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-20T22:21:19.355Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "GlobalAnalytics.cs",
-              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Metadata\\GlobalAnalytics.cs",
-              "RelativeDocumentMoniker": "DigitalTwin.app\\Metadata\\GlobalAnalytics.cs",
-              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Metadata\\GlobalAnalytics.cs",
-              "RelativeToolTip": "DigitalTwin.app\\Metadata\\GlobalAnalytics.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-20T22:21:11.661Z",
-              "EditorCaption": ""
-            }
-          ]
-        },
-        {
-          "DockedWidth": 1504,
-          "SelectedChildIndex": 0,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "SimulationController.cs",
               "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Infrastructure\\SimulationController.cs",
               "RelativeDocumentMoniker": "DigitalTwin.app\\Infrastructure\\SimulationController.cs",
               "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Infrastructure\\SimulationController.cs",
               "RelativeToolTip": "DigitalTwin.app\\Infrastructure\\SimulationController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAA1wE0AAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-20T22:22:05.104Z",
+              "WhenOpened": "2025-12-21T23:54:19.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExportToExcel.cs",
+              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.api\\Endpoints\\ExportToExcel.cs",
+              "RelativeDocumentMoniker": "DigitalTwin.api\\Endpoints\\ExportToExcel.cs",
+              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.api\\Endpoints\\ExportToExcel.cs",
+              "RelativeToolTip": "DigitalTwin.api\\Endpoints\\ExportToExcel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAywBYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T23:47:34.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetAnalytics.cs",
+              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.api\\Endpoints\\GetAnalytics.cs",
+              "RelativeDocumentMoniker": "DigitalTwin.api\\Endpoints\\GetAnalytics.cs",
+              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.api\\Endpoints\\GetAnalytics.cs",
+              "RelativeToolTip": "DigitalTwin.api\\Endpoints\\GetAnalytics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T23:10:23.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Execute.cs",
+              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.api\\Endpoints\\Execute.cs",
+              "RelativeDocumentMoniker": "DigitalTwin.api\\Endpoints\\Execute.cs",
+              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.api\\Endpoints\\Execute.cs",
+              "RelativeToolTip": "DigitalTwin.api\\Endpoints\\Execute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T23:47:38.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SimulationEngine.cs",
+              "DocumentMoniker": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Infrastructure\\SimulationEngine.cs",
+              "RelativeDocumentMoniker": "DigitalTwin.app\\Infrastructure\\SimulationEngine.cs",
+              "ToolTip": "F:\\projects\\Digital Twin\\DigitalTwin.app\\Infrastructure\\SimulationEngine.cs",
+              "RelativeToolTip": "DigitalTwin.app\\Infrastructure\\SimulationEngine.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA1wC8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T23:27:12.701Z",
               "EditorCaption": ""
             }
           ]

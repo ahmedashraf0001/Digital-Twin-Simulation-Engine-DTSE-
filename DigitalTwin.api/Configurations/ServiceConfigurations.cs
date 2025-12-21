@@ -1,9 +1,9 @@
-﻿using DigitalTwin.Core.Database;
-using DigitalTwin.Core.Helpers;
+﻿using DigitalTwin.Core.Helpers;
 using DigitalTwin.Core.Infrastructure;
 using DigitalTwin.Core.Interfaces;
+using DigitalTwin.Core.Persistence;
 using Microsoft.EntityFrameworkCore;
-using System.Net.NetworkInformation;
+
 namespace DigitalTwin.api.Configurations
 {
     public static partial class ServiceConfigurations
@@ -18,7 +18,7 @@ namespace DigitalTwin.api.Configurations
             services.AddSingleton<IExportService, ExportService>();
 
             services.AddScoped<ISimulationController, SimulationController>();
-            services.AddScoped(typeof(IDatabaseRepository<>), typeof(DatabaseRepository<>));
+            services.AddScoped<ISimulationRunRepository, SimulationRunRepository>();
 
             services.AddDbContext<ContextDB>(options =>
             {

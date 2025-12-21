@@ -15,7 +15,7 @@ namespace DigitalTwin.Core.Helpers
                 OldBottleneckResourceId = baseRun.BottleneckResource.Key,
                 NewBottleneckResourceId = comparedRun.BottleneckResource.Key,
             };
-            result.Recommendation = RecommedationSystem.GenerateRecommendation(result);
+            result.Recommendation = RecommendationSystem.GenerateRecommendation(result);
             return result;
         }
     }

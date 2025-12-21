@@ -36,6 +36,7 @@ namespace DigitalTwin.Core.Helpers
             var bestPerformingDuration = history.Select(e=>new PerformanceMilestone
             {
                 SimulationId = e.SimulationId,
+                SimulationName = e.SimulationName,
                 Value = e.TotalDuration.TotalSeconds,
                 FormattedValue = e.TotalDuration.ToString(@"hh\:mm\:ss")
 
@@ -43,6 +44,7 @@ namespace DigitalTwin.Core.Helpers
 
             var mostCostEffectiveRun = history.Select(e => new PerformanceMilestone { 
                 SimulationId = e.SimulationId,
+                SimulationName = e.SimulationName,
                 Value = (double)e.TotalCost,
                 FormattedValue = e.TotalCost.ToString("C0")
             }).OrderBy(e => e.Value).FirstOrDefault();

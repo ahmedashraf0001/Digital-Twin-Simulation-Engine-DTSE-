@@ -38,7 +38,7 @@ namespace DigitalTwin.Core.Database
 
         public async Task AddAsync(TEntity entity)
         {
-            await _set.AddAsync(entity);
+           await _set.AddAsync(entity);         
         }
 
         public async Task DeleteAsync(TEntity entity)

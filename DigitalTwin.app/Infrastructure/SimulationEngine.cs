@@ -1,10 +1,6 @@
-﻿using DigitalTwin.Core.Interfaces;
+﻿using DigitalTwin.Core.Helpers;
+using DigitalTwin.Core.Interfaces;
 using DigitalTwin.Core.Metadata;
-using System;
-using System.Collections.Generic;
-using System.Resources;
-using System.Text;
-using System.Threading.Tasks;
 using Task = DigitalTwin.Core.Metadata.Task;
 
 namespace DigitalTwin.Core.Infrastructure
@@ -62,13 +58,16 @@ namespace DigitalTwin.Core.Infrastructure
                 List<Task> tasksToStart = PrepareInitialTasks(executions);
                 tasksToStart = ProcessEventQueue(executions, tasksToStart);
                 var bottleneckResource = CalculateBottleNeck(executions);
-
-                return BuildSimulationResult(executions, SimulationStatus.Success, bottleneckResource);
+                var result = BuildSimulationResult(executions, SimulationStatus.Success, bottleneckResource);
+                SimulationFingerPrintService.GenerateSimulationFingerprint(result);
+                return result;
             }
             catch (Exception ex)
             {
                 Console.WriteLine(ex.ToString());
-                return BuildSimulationResult(executions, SimulationStatus.Failed, default);
+                var result = BuildSimulationResult(executions, SimulationStatus.Failed, default);
+                SimulationFingerPrintService.GenerateSimulationFingerprint(result);
+                return result;
             }
             finally
             {
@@ -128,6 +127,7 @@ namespace DigitalTwin.Core.Infrastructure
             return new SimulationRun
             {
                 SimulationId = Guid.NewGuid(),
+                SimulationName = Parameters.SimulationName,
                 Status = status,
                 ExecutedTasks = executions,
                 ResourceSummaries = summary,

@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel.DataAnnotations;
-using System.Text;
+﻿using System.ComponentModel.DataAnnotations;
 
 namespace DigitalTwin.Core.Metadata
 {
@@ -14,6 +11,7 @@ namespace DigitalTwin.Core.Metadata
     {
         [Key]
         public Guid SimulationId { get; set; }
+        public string SimulationName { get; set; } = string.Empty;
         public SimulationStatus Status { get; set; }
         public List<TaskExecution> ExecutedTasks { get; set; }
         public List<ResourceSummary> ResourceSummaries { get; set; }

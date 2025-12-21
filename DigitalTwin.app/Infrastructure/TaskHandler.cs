@@ -23,7 +23,7 @@ namespace DigitalTwin.Core.Infrastructure
         }
         public void Clear()
         {
-            this.tasks?.Clear();
+            tasks?.Clear();
             resources?.Clear();
             resourceManager.clear();
         }
@@ -33,7 +33,8 @@ namespace DigitalTwin.Core.Infrastructure
         }
         public TaskExecution? StartTask(Task task, double currentTime)
         {
-            if (!isInitialized()) { throw new InvalidOperationException("TaskHandler is not initialized. Please call initialize() before using this method."); }
+            if (!isInitialized()) 
+            { throw new InvalidOperationException("TaskHandler is not initialized. Please call initialize() before using this method."); }
             try
             {
                 double startTime = currentTime;
