@@ -1,10 +1,10 @@
-﻿using DigitalTwin.Core.Interfaces;
-using DigitalTwin.Core.Metadata;
+﻿using DigitalTwin.Core.DTOs;
+using DigitalTwin.Core.Interfaces;
 using FastEndpoints;
 
 namespace DigitalTwin.Web.Endpoints
 {
-    public class GetRuns : EndpointWithoutRequest<IEnumerable<SimulationRun>>
+    public class GetRuns : EndpointWithoutRequest<IEnumerable<SimulationRunDto>>
     {
         ISimulationController Controller;
         public GetRuns(ISimulationController Controller)

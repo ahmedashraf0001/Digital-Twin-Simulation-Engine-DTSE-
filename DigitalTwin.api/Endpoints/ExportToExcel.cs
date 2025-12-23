@@ -1,5 +1,4 @@
 ﻿using DigitalTwin.Core.Interfaces;
-using DigitalTwin.Core.Metadata;
 using FastEndpoints;
 
 namespace DigitalTwin.Web.Endpoints

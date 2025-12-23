@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "m06bIlvqnWc=",
+  "dgSpecHash": "5CK5yt9WU9s=",
   "success": true,
   "projectFilePath": "F:\\projects\\Digital Twin\\DigitalTwin.api\\DigitalTwin.Web.csproj",
   "expectedPackageFiles": [
@@ -12,7 +12,8 @@
     "C:\\Users\\lyr1csan\\.nuget\\packages\\fastendpoints\\7.1.1\\fastendpoints.7.1.1.nupkg.sha512",
     "C:\\Users\\lyr1csan\\.nuget\\packages\\fastendpoints.attributes\\7.1.1\\fastendpoints.attributes.7.1.1.nupkg.sha512",
     "C:\\Users\\lyr1csan\\.nuget\\packages\\fastendpoints.messaging.core\\7.1.1\\fastendpoints.messaging.core.7.1.1.nupkg.sha512",
-    "C:\\Users\\lyr1csan\\.nuget\\packages\\fluentvalidation\\12.1.0\\fluentvalidation.12.1.0.nupkg.sha512",
+    "C:\\Users\\lyr1csan\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
+    "C:\\Users\\lyr1csan\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.1.1\\fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
     "C:\\Users\\lyr1csan\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
     "C:\\Users\\lyr1csan\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.1\\microsoft.data.sqlite.core.10.0.1.nupkg.sha512",
     "C:\\Users\\lyr1csan\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.1\\microsoft.entityframeworkcore.10.0.1.nupkg.sha512",

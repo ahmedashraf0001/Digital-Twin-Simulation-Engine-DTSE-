@@ -1,10 +1,10 @@
-﻿using DigitalTwin.Core.Interfaces;
-using DigitalTwin.Core.Metadata;
+﻿using DigitalTwin.Core.DTOs;
+using DigitalTwin.Core.Interfaces;
 using FastEndpoints;
 
 namespace DigitalTwin.Web.Endpoints
 {
-    public class GetRunById : Endpoint<GetRunById.Request, SimulationRun>
+    public class GetRunById : Endpoint<GetRunById.Request, SimulationRunDto>
     {
         public class Request
         {
@@ -24,6 +24,11 @@ namespace DigitalTwin.Web.Endpoints
         public override async System.Threading.Tasks.Task HandleAsync(Request req, System.Threading.CancellationToken ct)
         {
             var result = await Controller.GetSimulationRunByIdAsync(req.RunId);
+            if (result == null)
+            {
+                await Send.NotFoundAsync(ct);
+                return;
+            }
             await Send.OkAsync(result, ct);
         }
     }

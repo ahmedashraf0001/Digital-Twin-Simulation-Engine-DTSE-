@@ -1,40 +1,50 @@
-﻿using DigitalTwin.Core.Helpers;
+﻿using DigitalTwin.Core.DTOs;
+using DigitalTwin.Core.Helpers;
 using DigitalTwin.Core.Interfaces;
+using DigitalTwin.Core.Mappers;
 using DigitalTwin.Core.Metadata;
 
 namespace DigitalTwin.Core.Infrastructure
 {
     public class SimulationController : ISimulationController
     {
-        private SimulationParameters Parameters;
+        private SimulationParameters? Parameters;
         private readonly ISimulationRunRepository _simulationRunRepository;
         private readonly ISimulationEngine Engine;
-        private readonly IExportService exportService;
-        public SimulationController(ISimulationEngine Engine, ISimulationRunRepository simulationRunRepository, IExportService exportService)
+        private readonly IExportHelper exportService;
+
+        public SimulationController(ISimulationEngine Engine, ISimulationRunRepository simulationRunRepository, IExportHelper exportService)
         {
             this.Engine = Engine;            
             _simulationRunRepository = simulationRunRepository;
             this.exportService = exportService;
         }
-        public void InitializeEngine(SimulationParameters parameters)
+
+        public void InitializeEngine(SimulationParametersDto parametersDto)
         {
+            var parameters = parametersDto.ToEntity();
             this.Parameters = parameters;
             Engine.Initialize(parameters);
         }
+
         public bool IsInitialized()
         {
             return Engine.IsInitialized();
         }
+
         public async System.Threading.Tasks.Task ClearRunsAsync()
         {
             await _simulationRunRepository.ClearAsync();
         }
-        public async Task<ComparisonResult> CompareRunsAsync(Guid firstRunId, Guid secondRunId)
+
+        public async Task<ComparisonResultDto> CompareRunsAsync(CompareRunsRequestDto request)
         {
-            var baseRun = await _simulationRunRepository.GetByIdAsync(firstRunId);
-            var comparedRun = await _simulationRunRepository.GetByIdAsync(secondRunId);
-            return CompareRunsService.Compare(baseRun, comparedRun);
+            var baseRun = await _simulationRunRepository.GetByIdAsync(request.FirstRunId);
+            var comparedRun = await _simulationRunRepository.GetByIdAsync(request.SecondRunId);
+            var result = CompareRunsHelper.Compare(baseRun, comparedRun);
+            return result.ToDto();
         }
+
         public async Task<byte[]> ExportRunToExcelAsync(Guid id)
         {
             var run = await _simulationRunRepository.GetByIdAsync(id);
@@ -43,25 +53,33 @@ namespace DigitalTwin.Core.Infrastructure
 
             return exportService.GenerateExcel(run.ExecutedTasks, "Simulations Report");
         }
-        public async Task<GlobalAnalytics> GetGlobalAnalytics()
+
+        public async Task<GlobalAnalyticsDto> GetGlobalAnalytics()
         {
             var list = await _simulationRunRepository.GetAllAsync(); 
-            return GlobalAnalyticsService.GetGlobalAnalytics(list);
+            var analytics = GlobalAnalyticsHelper.GetGlobalAnalytics(list);
+            return analytics.ToDto();
         }
-        public async Task<SimulationRun?> GetSimulationRunByIdAsync(Guid id)
+
+        public async Task<SimulationRunDto?> GetSimulationRunByIdAsync(Guid id)
         {
-            return await _simulationRunRepository.GetByIdAsync(id);
+            var run = await _simulationRunRepository.GetByIdAsync(id);
+            return run?.ToDto();
         }
-        public async Task<IEnumerable<SimulationRun>> GetSimulationRunsAsync()
+
+        public async Task<IEnumerable<SimulationRunDto>> GetSimulationRunsAsync()
         {
-            return await _simulationRunRepository.GetAllAsync();
+            var runs = await _simulationRunRepository.GetAllAsync();
+            return runs.Select(r => r.ToDto());
         }
-        public async Task<SimulationRun> RunSimulationAsync(SimulationParameters parameters)
+
+        public async Task<SimulationRunDto> RunSimulationAsync(SimulationParametersDto parametersDto)
         {
+            var parameters = parametersDto.ToEntity();
             Engine.Initialize(parameters);
             var result = await Engine.Run();
             await _simulationRunRepository.AddIfNotExistsAsync(result);
-            return result;
+            return result.ToDto();
         }
     }
 }

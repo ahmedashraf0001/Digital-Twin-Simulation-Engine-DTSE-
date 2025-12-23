@@ -2,6 +2,7 @@
 using DigitalTwin.Core.Infrastructure;
 using DigitalTwin.Core.Interfaces;
 using DigitalTwin.Core.Persistence;
+using DocumentFormat.OpenXml.Office2016.Drawing.ChartDrawing;
 using Microsoft.EntityFrameworkCore;
 
 namespace DigitalTwin.api.Configurations
@@ -15,7 +16,7 @@ namespace DigitalTwin.api.Configurations
             services.AddSingleton<IDependancyManager, DependancyManager>();
             services.AddSingleton<ISimulationClock, SimulationClock>();
             services.AddSingleton<IResourceManager, ResourceManager>();
-            services.AddSingleton<IExportService, ExportService>();
+            services.AddSingleton<IExportHelper, ExportHelper>();
 
             services.AddScoped<ISimulationController, SimulationController>();
             services.AddScoped<ISimulationRunRepository, SimulationRunRepository>();

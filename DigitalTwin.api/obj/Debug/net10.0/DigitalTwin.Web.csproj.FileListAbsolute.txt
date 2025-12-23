@@ -111,7 +111,6 @@ F:\projects\Digital Twin\DigitalTwin.api\obj\Debug\net10.0\staticwebassets.build
 F:\projects\Digital Twin\DigitalTwin.api\obj\Debug\net10.0\staticwebassets.development.json
 F:\projects\Digital Twin\DigitalTwin.api\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 F:\projects\Digital Twin\DigitalTwin.api\obj\Debug\net10.0\swae.build.ex.cache
-F:\projects\Digital Twin\DigitalTwin.api\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 F:\projects\Digital Twin\DigitalTwin.api\obj\Debug\net10.0\DigitalT.E9A4191B.Up2Date
 F:\projects\Digital Twin\DigitalTwin.api\obj\Debug\net10.0\DigitalTwin.Web.dll
 F:\projects\Digital Twin\DigitalTwin.api\obj\Debug\net10.0\refint\DigitalTwin.Web.dll
@@ -126,3 +125,5 @@ F:\projects\Digital Twin\DigitalTwin.api\bin\Debug\net10.0\ExcelNumberFormat.dll
 F:\projects\Digital Twin\DigitalTwin.api\bin\Debug\net10.0\RBush.dll
 F:\projects\Digital Twin\DigitalTwin.api\bin\Debug\net10.0\SixLabors.Fonts.dll
 F:\projects\Digital Twin\DigitalTwin.api\bin\Debug\net10.0\System.IO.Packaging.dll
+F:\projects\Digital Twin\DigitalTwin.api\bin\Debug\net10.0\FluentValidation.DependencyInjectionExtensions.dll
+F:\projects\Digital Twin\DigitalTwin.api\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

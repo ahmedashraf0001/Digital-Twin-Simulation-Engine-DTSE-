@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DigitalTwin.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e090734771b32063ec14559753876e2b188d8320")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+83c213263e5476e09eab961d2af2af3c9b8507f4")]
 [assembly: System.Reflection.AssemblyProductAttribute("DigitalTwin.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DigitalTwin.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

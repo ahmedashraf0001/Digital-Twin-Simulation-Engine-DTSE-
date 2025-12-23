@@ -1,11 +1,10 @@
-﻿using DigitalTwin.Core.Interfaces;
-using DigitalTwin.Core.Metadata;
-using DigitalTwin.Web.Dtos;
+﻿using DigitalTwin.Core.DTOs;
+using DigitalTwin.Core.Interfaces;
 using FastEndpoints;
 
 namespace DigitalTwin.Web.Endpoints
 {
-    public class Compare:Endpoint<CompareRequest, ComparisonResult>
+    public class Compare : Endpoint<CompareRunsRequestDto, ComparisonResultDto>
     {
         ISimulationController Controller;
         public Compare(ISimulationController Controller)
@@ -17,9 +16,9 @@ namespace DigitalTwin.Web.Endpoints
             Post("/process/compare");
             AllowAnonymous();
         }
-        public override async System.Threading.Tasks.Task HandleAsync(CompareRequest req, CancellationToken ct)
+        public override async System.Threading.Tasks.Task HandleAsync(CompareRunsRequestDto req, CancellationToken ct)
         {
-            var result = await Controller.CompareRunsAsync(req.FirstRunId, req.SecondRunId);
+            var result = await Controller.CompareRunsAsync(req);
             await Send.OkAsync(result, ct);
         }
     }

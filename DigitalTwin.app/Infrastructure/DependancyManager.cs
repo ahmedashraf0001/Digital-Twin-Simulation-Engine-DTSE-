@@ -16,6 +16,8 @@ namespace DigitalTwin.Core.Infrastructure
         }
         public void initialize(List<Task> Tasks)
         {
+            if(Tasks.Count == 0)
+                throw new InvalidOperationException("Task list is empty. Cannot initialize DependancyManager with an empty task list.");
             Clear();
             _AllTasks = Tasks.ToDictionary(r => r.Id);
         }

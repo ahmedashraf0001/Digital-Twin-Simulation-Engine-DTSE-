@@ -28,7 +28,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "DigitalTwin.Core.Metadata.GlobalAnalytics",
+        "Type": "DigitalTwin.Core.DTOs.GlobalAnalyticsDto",
         "MediaTypes": [
           "application/json"
         ],
@@ -46,14 +46,14 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "CompareRequest",
-        "Type": "DigitalTwin.Web.Dtos.CompareRequest",
+        "Name": "CompareRunsRequestDto",
+        "Type": "DigitalTwin.Core.DTOs.CompareRunsRequestDto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "DigitalTwin.Core.Metadata.ComparisonResult",
+        "Type": "DigitalTwin.Core.DTOs.ComparisonResultDto",
         "MediaTypes": [
           "application/json"
         ],
@@ -71,21 +71,21 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "SimulationParameters",
-        "Type": "DigitalTwin.Core.Metadata.SimulationParameters",
+        "Name": "SimulationParametersDto",
+        "Type": "DigitalTwin.Core.DTOs.SimulationParametersDto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "DigitalTwin.Core.Metadata.SimulationRun",
+        "Type": "DigitalTwin.Core.DTOs.SimulationRunDto",
         "MediaTypes": [
           "application/json"
         ],
         "StatusCode": 200
       }
     ],
-    "EndpointName": "DigitalTwinapiEndpointsExecute"
+    "EndpointName": "DigitalTwinWebEndpointsExecute"
   },
   {
     "ContainingType": "FastEndpoints.MainExtensions\u002B\u003C\u003Ec",
@@ -97,7 +97,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[DigitalTwin.Core.Metadata.SimulationRun, DigitalTwin.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[DigitalTwin.Core.DTOs.SimulationRunDto, DigitalTwin.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "application/json"
         ],
@@ -122,7 +122,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "DigitalTwin.Core.Metadata.SimulationRun",
+        "Type": "DigitalTwin.Core.DTOs.SimulationRunDto",
         "MediaTypes": [
           "application/json"
         ],

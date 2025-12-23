@@ -23,7 +23,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/CompareRequest"
+                "$ref": "#/components/schemas/CompareRunsRequestDto"
               }
             }
           },
@@ -35,7 +35,37 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/ComparisonResult"
+                  "$ref": "#/components/schemas/ComparisonResultDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/process/execute": {
+      "post": {
+        "tags": [
+          "DigitalTwin.Web"
+        ],
+        "operationId": "DigitalTwinWebEndpointsExecute",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SimulationParametersDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SimulationRunDto"
                 }
               }
             }
@@ -91,7 +121,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/GlobalAnalytics"
+                  "$ref": "#/components/schemas/GlobalAnalyticsDto"
                 }
               }
             }
@@ -126,7 +156,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/SimulationRun"
+                  "$ref": "#/components/schemas/SimulationRunDto"
                 }
               }
             }
@@ -148,38 +178,8 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/SimulationRun"
+                    "$ref": "#/components/schemas/SimulationRunDto"
                   }
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/process/execute": {
-      "post": {
-        "tags": [
-          "DigitalTwin.Web"
-        ],
-        "operationId": "DigitalTwinapiEndpointsExecute",
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/SimulationParameters"
-              }
-            }
-          },
-          "required": true
-        },
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/SimulationRun"
                 }
               }
             }
@@ -210,7 +210,7 @@
   },
   "components": {
     "schemas": {
-      "CompareRequest": {
+      "CompareRunsRequestDto": {
         "type": "object",
         "properties": {
           "firstRunId": {
@@ -223,7 +223,7 @@
           }
         }
       },
-      "ComparisonResult": {
+      "ComparisonResultDto": {
         "type": "object",
         "properties": {
           "baseRunId": {
@@ -269,7 +269,7 @@
           }
         }
       },
-      "GlobalAnalytics": {
+      "GlobalAnalyticsDto": {
         "type": "object",
         "properties": {
           "totalSimulationsCount": {
@@ -319,10 +319,24 @@
             "format": "double"
           },
           "bestPerformingDuration": {
-            "$ref": "#/components/schemas/PerformanceMilestone"
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/PerformanceMilestoneDto"
+              }
+            ]
           },
           "mostCostEffectiveRun": {
-            "$ref": "#/components/schemas/PerformanceMilestone"
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/PerformanceMilestoneDto"
+              }
+            ]
           }
         }
       },
@@ -347,28 +361,7 @@
           }
         }
       },
-      "KeyValuePairOfGuidAnddouble": {
-        "required": [
-          "key",
-          "value"
-        ],
-        "type": "object",
-        "properties": {
-          "key": {
-            "type": "string",
-            "format": "uuid"
-          },
-          "value": {
-            "pattern": "^-?(?:0|[1-9]\\d*)(?:\\.\\d+)?(?:[eE][+-]?\\d+)?$",
-            "type": [
-              "number",
-              "string"
-            ],
-            "format": "double"
-          }
-        }
-      },
-      "PerformanceMilestone": {
+      "PerformanceMilestoneDto": {
         "type": "object",
         "properties": {
           "simulationId": {
@@ -400,21 +393,24 @@
           }
         }
       },
-      "Resource": {
+      "ResourceDto": {
         "type": "object",
         "properties": {
           "id": {
-            "type": "string",
+            "type": [
+              "null",
+              "string"
+            ],
             "format": "uuid"
           },
           "name": {
             "type": "string"
           },
           "type": {
-            "$ref": "#/components/schemas/ResourceType"
+            "type": "string"
           },
           "status": {
-            "$ref": "#/components/schemas/ResourceStatus"
+            "type": "string"
           },
           "hourlyRate": {
             "pattern": "^-?(?:0|[1-9]\\d*)(?:\\.\\d+)?$",
@@ -450,7 +446,7 @@
           }
         }
       },
-      "ResourceRequirement": {
+      "ResourceRequirementDto": {
         "type": "object",
         "properties": {
           "resourceId": {
@@ -467,13 +463,7 @@
           }
         }
       },
-      "ResourceStatus": {
-        "enum": [
-          "InUse",
-          "Released"
-        ]
-      },
-      "ResourceSummary": {
+      "ResourceSummaryDto": {
         "type": "object",
         "properties": {
           "id": {
@@ -488,18 +478,18 @@
             "type": "string"
           },
           "usage": {
-            "$ref": "#/components/schemas/ResourceUsage"
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/ResourceUsageDto"
+              }
+            ]
           }
         }
       },
-      "ResourceType": {
-        "enum": [
-          "Human",
-          "Equipment",
-          "Material"
-        ]
-      },
-      "ResourceUsage": {
+      "ResourceUsageDto": {
         "type": "object",
         "properties": {
           "id": {
@@ -556,7 +546,7 @@
           }
         }
       },
-      "SimulationParameters": {
+      "SimulationParametersDto": {
         "type": "object",
         "properties": {
           "simulationName": {
@@ -565,18 +555,18 @@
           "tasks": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/Task"
+              "$ref": "#/components/schemas/TaskDto"
             }
           },
           "resources": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/Resource"
+              "$ref": "#/components/schemas/ResourceDto"
             }
           }
         }
       },
-      "SimulationRun": {
+      "SimulationRunDto": {
         "type": "object",
         "properties": {
           "simulationId": {
@@ -587,18 +577,18 @@
             "type": "string"
           },
           "status": {
-            "$ref": "#/components/schemas/SimulationStatus"
+            "type": "string"
           },
           "executedTasks": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/TaskExecution"
+              "$ref": "#/components/schemas/TaskExecutionDto"
             }
           },
           "resourceSummaries": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/ResourceSummary"
+              "$ref": "#/components/schemas/ResourceSummaryDto"
             }
           },
           "totalCost": {
@@ -609,23 +599,31 @@
             ],
             "format": "double"
           },
-          "bottleneckResource": {
-            "$ref": "#/components/schemas/KeyValuePairOfGuidAnddouble"
+          "bottleneckResourceId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "bottleneckResourceValue": {
+            "pattern": "^-?(?:0|[1-9]\\d*)(?:\\.\\d+)?(?:[eE][+-]?\\d+)?$",
+            "type": [
+              "number",
+              "string"
+            ],
+            "format": "double"
           },
           "totalDuration": {
-            "pattern": "^-?(\\d+\\.)?\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,7})?$",
             "type": "string"
           }
         }
       },
-      "SimulationStatus": {
-        "type": "integer"
-      },
-      "Task": {
+      "TaskDto": {
         "type": "object",
         "properties": {
           "id": {
-            "type": "string",
+            "type": [
+              "null",
+              "string"
+            ],
             "format": "uuid"
           },
           "name": {
@@ -656,15 +654,15 @@
             "format": "double"
           },
           "status": {
-            "$ref": "#/components/schemas/TaskStatus"
+            "type": "string"
           },
           "requiredResources": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/ResourceRequirement"
+              "$ref": "#/components/schemas/ResourceRequirementDto"
             }
           },
-          "dependancies": {
+          "dependencies": {
             "type": "array",
             "items": {
               "type": "string",
@@ -673,7 +671,7 @@
           }
         }
       },
-      "TaskExecution": {
+      "TaskExecutionDto": {
         "type": "object",
         "properties": {
           "taskId": {
@@ -684,11 +682,9 @@
             "type": "string"
           },
           "startTime": {
-            "pattern": "^-?(\\d+\\.)?\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,7})?$",
             "type": "string"
           },
           "endTime": {
-            "pattern": "^-?(\\d+\\.)?\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,7})?$",
             "type": "string"
           },
           "setupCost": {
@@ -708,7 +704,7 @@
             "format": "double"
           },
           "status": {
-            "$ref": "#/components/schemas/TaskStatus"
+            "type": "string"
           },
           "duration": {
             "pattern": "^-?(?:0|[1-9]\\d*)$",
@@ -719,14 +715,6 @@
             "format": "int32"
           }
         }
-      },
-      "TaskStatus": {
-        "enum": [
-          "Pending",
-          "Ready",
-          "Running",
-          "Complete"
-        ]
       }
     }
   },

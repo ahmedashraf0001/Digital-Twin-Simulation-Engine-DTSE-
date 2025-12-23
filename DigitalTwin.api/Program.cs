@@ -19,6 +19,7 @@ namespace DigitalTwin.api
             builder.Services.InjectUpTime();
             builder.Services.ConfigureCors();
             builder.Services.AddEndpointsApiExplorer();
+            
             builder.Services.AddFastEndpoints();
             var app = builder.Build();
 

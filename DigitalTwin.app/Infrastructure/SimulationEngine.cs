@@ -59,14 +59,14 @@ namespace DigitalTwin.Core.Infrastructure
                 tasksToStart = ProcessEventQueue(executions, tasksToStart);
                 var bottleneckResource = CalculateBottleNeck(executions);
                 var result = BuildSimulationResult(executions, SimulationStatus.Success, bottleneckResource);
-                SimulationFingerPrintService.GenerateSimulationFingerprint(result);
+                SimulationFingerPrintHelper.GenerateSimulationFingerprint(result);
                 return result;
             }
             catch (Exception ex)
             {
                 Console.WriteLine(ex.ToString());
                 var result = BuildSimulationResult(executions, SimulationStatus.Failed, default);
-                SimulationFingerPrintService.GenerateSimulationFingerprint(result);
+                SimulationFingerPrintHelper.GenerateSimulationFingerprint(result);
                 return result;
             }
             finally

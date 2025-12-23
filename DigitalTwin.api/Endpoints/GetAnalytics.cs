@@ -1,10 +1,10 @@
-﻿using DigitalTwin.Core.Interfaces;
-using DigitalTwin.Core.Metadata;
+﻿using DigitalTwin.Core.DTOs;
+using DigitalTwin.Core.Interfaces;
 using FastEndpoints;
 
 namespace DigitalTwin.Web.Endpoints
 {
-    public class GetAnalytics:EndpointWithoutRequest<GlobalAnalytics>
+    public class GetAnalytics : EndpointWithoutRequest<GlobalAnalyticsDto>
     {
         ISimulationController Controller;
         public GetAnalytics(ISimulationController Controller)
