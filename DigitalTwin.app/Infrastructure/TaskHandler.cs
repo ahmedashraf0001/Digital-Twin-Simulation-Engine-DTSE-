@@ -26,6 +26,8 @@ namespace DigitalTwin.Core.Infrastructure
             tasks?.Clear();
             resources?.Clear();
             resourceManager.clear();
+            tasks = null;
+            resources = null;
         }
         public bool isInitialized()
         {
@@ -57,7 +59,6 @@ namespace DigitalTwin.Core.Infrastructure
                 Name = task.Name,
                 StartTime = TimeSpan.FromSeconds(startTime),
                 EndTime = TimeSpan.FromSeconds(endTime),
-                ReadyAt = task.ReadyAt,
                 SetupCost = task.SetupCost, 
                 Status = task.Status,
                 AssignedResources = task.RequiredResources

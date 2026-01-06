@@ -21,10 +21,6 @@ namespace DigitalTwin.Web.Validators
                 .GreaterThan(0)
                 .WithMessage("Task duration must be greater than zero");
 
-            RuleFor(x => x.ReadyAt)
-                .GreaterThanOrEqualTo(0)
-                .WithMessage("ReadyAt cannot be negative");
-
             RuleFor(x => x.SetupCost)
                 .GreaterThanOrEqualTo(0)
                 .WithMessage("Setup cost cannot be negative");

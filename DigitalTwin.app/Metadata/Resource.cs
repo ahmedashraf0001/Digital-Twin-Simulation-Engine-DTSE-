@@ -24,7 +24,7 @@ namespace DigitalTwin.Core.Metadata
         public ResourceType Type { get; set; }
         [JsonConverter(typeof(JsonStringEnumConverter))]
         public ResourceStatus Status { get; set; } = ResourceStatus.Released;
-        public decimal HourlyRate { get; set; } // تكلفة الساعة وهو شغال
+        public decimal WorkingRate { get; set; } // تكلفة الساعة وهو شغال
         public decimal IdleRate { get; set; }   // تكلفة الساعة وهو واقف
         public int Capacity { get; set; }
         public int Available { get; set; }

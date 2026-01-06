@@ -5,7 +5,6 @@ namespace DigitalTwin.Core.Mappers
 {
     public static class DtoMapper
     {
-        #region Entity to DTO Mappings
 
         public static TaskDto ToDto(this Metadata.Task entity)
         {
@@ -14,7 +13,6 @@ namespace DigitalTwin.Core.Mappers
                 Id = entity.Id,
                 Name = entity.Name,
                 Duration = entity.Duration,
-                ReadyAt = entity.ReadyAt,
                 SetupCost = entity.SetupCost,
                 Status = entity.Status.ToString(),
                 RequiredResources = entity.RequiredResources?.Select(r => r.ToDto()).ToList() ?? new(),
@@ -39,7 +37,7 @@ namespace DigitalTwin.Core.Mappers
                 Name = entity.Name,
                 Type = entity.Type.ToString(),
                 Status = entity.Status.ToString(),
-                HourlyRate = entity.HourlyRate,
+                HourlyRate = entity.WorkingRate,
                 IdleRate = entity.IdleRate,
                 Capacity = entity.Capacity,
                 Available = entity.Available
@@ -65,7 +63,6 @@ namespace DigitalTwin.Core.Mappers
                 StartTime = entity.StartTime.ToString(@"hh\:mm\:ss"),
                 EndTime = entity.EndTime.ToString(@"hh\:mm\:ss"),
                 SetupCost = entity.SetupCost,
-                ReadyAt = entity.ReadyAt,
                 Status = entity.Status.ToString(),
                 Duration = entity.Duration
             };
@@ -151,9 +148,6 @@ namespace DigitalTwin.Core.Mappers
             };
         }
 
-        #endregion
-
-        #region DTO to Entity Mappings
 
         public static Metadata.Task ToEntity(this TaskDto dto)
         {
@@ -162,7 +156,6 @@ namespace DigitalTwin.Core.Mappers
                 Id = dto.Id ?? Guid.NewGuid(),
                 Name = dto.Name,
                 Duration = dto.Duration,
-                ReadyAt = dto.ReadyAt,
                 SetupCost = dto.SetupCost,
                 Status = Enum.TryParse<Metadata.TaskStatus>(dto.Status, out var status) ? status : Metadata.TaskStatus.Pending,
                 RequiredResources = dto.RequiredResources?.Select(r => r.ToEntity()).ToList() ?? new(),
@@ -187,7 +180,7 @@ namespace DigitalTwin.Core.Mappers
                 Name = dto.Name,
                 Type = Enum.TryParse<ResourceType>(dto.Type, out var type) ? type : ResourceType.Equipment,
                 Status = Enum.TryParse<ResourceStatus>(dto.Status, out var status) ? status : ResourceStatus.Released,
-                HourlyRate = dto.HourlyRate,
+                WorkingRate = dto.HourlyRate,
                 IdleRate = dto.IdleRate,
                 Capacity = dto.Capacity,
                 Available = dto.Available
@@ -203,7 +196,5 @@ namespace DigitalTwin.Core.Mappers
                 Resources = dto.Resources?.Select(r => r.ToEntity()).ToList() ?? new()
             };
         }
-
-        #endregion
     }
 }

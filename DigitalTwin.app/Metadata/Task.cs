@@ -16,7 +16,6 @@ namespace DigitalTwin.Core.Metadata
         public Guid Id { get; set; } = Guid.NewGuid();
         public string Name { get; set; } = string.Empty;
         public double Duration { get; set; }
-        public double ReadyAt { get; set; }
         public decimal SetupCost { get; set; } // تكلفة ثابتة لبداية المهمة
         [JsonConverter(typeof(JsonStringEnumConverter))]
         public TaskStatus Status { get; set; } = TaskStatus.Pending;

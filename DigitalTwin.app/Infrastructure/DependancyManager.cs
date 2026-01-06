@@ -11,11 +11,10 @@ namespace DigitalTwin.Core.Infrastructure
     public class DependancyManager: IDependancyManager
     {
         public Dictionary<Guid, Task> _AllTasks;
-        public DependancyManager()
-        {
-        }
         public void initialize(List<Task> Tasks)
         {
+            if(Tasks == null)
+                throw new ArgumentNullException(nameof(Tasks));
             if(Tasks.Count == 0)
                 throw new InvalidOperationException("Task list is empty. Cannot initialize DependancyManager with an empty task list.");
             Clear();
@@ -28,6 +27,7 @@ namespace DigitalTwin.Core.Infrastructure
         public void Clear()
         {
             _AllTasks?.Clear();
+            _AllTasks = null;
         }
         public List<Task> GetInitialTasks()
         {

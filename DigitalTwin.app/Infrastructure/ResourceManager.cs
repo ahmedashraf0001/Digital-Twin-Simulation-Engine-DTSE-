@@ -15,6 +15,10 @@ namespace DigitalTwin.Core.Infrastructure
         }
         public void initialize(IEnumerable<Resource> resources)
         {
+            if(resources == null)
+            {
+                throw new ArgumentNullException(nameof(resources));
+            }
             clear();
             foreach (var res in resources)
             {
@@ -23,7 +27,7 @@ namespace DigitalTwin.Core.Infrastructure
         }
         public bool isInitialized()
         {
-            return _resources != null;
+            return _resources.Count > 0;
         }
         public void clear()
         {

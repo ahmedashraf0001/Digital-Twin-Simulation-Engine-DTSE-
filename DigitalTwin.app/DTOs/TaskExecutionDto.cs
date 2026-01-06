@@ -7,7 +7,6 @@ namespace DigitalTwin.Core.DTOs
         public string StartTime { get; set; } = string.Empty;
         public string EndTime { get; set; } = string.Empty;
         public decimal SetupCost { get; set; }
-        public double ReadyAt { get; set; }
         public string Status { get; set; } = string.Empty;
         public int Duration { get; set; }
     }

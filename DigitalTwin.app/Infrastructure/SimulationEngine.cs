@@ -25,6 +25,10 @@ namespace DigitalTwin.Core.Infrastructure
         }
         public void Initialize(SimulationParameters Parameters)
         {
+            if (Parameters == null)
+            {
+                throw new ArgumentNullException(nameof(Parameters));
+            }
             this.Parameters = Parameters;
             DependancyManager.initialize(this.Parameters.Tasks);
             TaskHandler.initialize(this.Parameters.Tasks, this.Parameters.Resources);
@@ -104,7 +108,6 @@ namespace DigitalTwin.Core.Infrastructure
                     TaskHandler.CompleteTask(completedTask);
 
                     var UnlockedTasks = DependancyManager.GetUnlockedTasks(completedTask);
-                    UnlockedTasks.ForEach(t => t.ReadyAt = Clock.CurrentTime);
                     ReadyPool.AddRange(UnlockedTasks);
                     tasksToStart = TaskHandler.SelectReadyTasks(ReadyPool);
                     foreach (var task in tasksToStart)
@@ -175,7 +178,7 @@ namespace DigitalTwin.Core.Infrastructure
             double totalAvailableCapacitySeconds = totalTime * assignedResource.Capacity;
             double idleTime = totalAvailableCapacitySeconds - activeTime;
 
-            decimal activeCost = (decimal)(activeTime / 3600) * assignedResource.HourlyRate;
+            decimal activeCost = (decimal)(activeTime / 3600) * assignedResource.WorkingRate;
             decimal idleCost = (decimal)(idleTime / 3600) * assignedResource.IdleRate;
 
             double utilizationRate = totalAvailableCapacitySeconds > 0
